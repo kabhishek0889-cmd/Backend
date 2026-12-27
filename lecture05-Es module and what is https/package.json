@@ -1,0 +1,12 @@
+{
+  "name": "https-server-without-express",
+  "version": "1.0.0",
+  "description": "hello",
+  "license": "ISC",
+  "author": "abhishek",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

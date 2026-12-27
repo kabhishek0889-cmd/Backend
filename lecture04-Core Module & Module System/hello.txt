@@ -1,0 +1,3 @@
+hii this is a promise based asynchronous file write operationhello ji 
+hello ji 
+hello ji 
