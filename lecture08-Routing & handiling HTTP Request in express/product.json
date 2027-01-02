@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "category": "Electronics",
+    "name": "Laptop",
+    "price": 55000,
+    "rating": 4.5
+  },
+  {
+    "id": 2,
+    "category": "Electronics",
+    "name": "Smartphone",
+    "price": 25000,
+    "rating": 4.3
+  },
+  {
+    "id": 3,
+    "category": "Clothing",
+    "name": "T-Shirt",
+    "price": 599,
+    "rating": 4.2
+  },
+  {
+    "id": 4,
+    "category": "Clothing",
+    "name": "Jeans",
+    "price": 1499,
+    "rating": 4.4
+  },
+  {
+    "id": 5,
+    "category": "Footwear",
+    "name": "Running Shoes",
+    "price": 2999,
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "category": "Footwear",
+    "name": "Sneakers",
+    "price": 1999,
+    "rating": 4.1
+  },
+  {
+    "id": 7,
+    "category": "Furniture",
+    "name": "Office Chair",
+    "price": 4500,
+    "rating": 4.7
+  },
+  {
+    "id": 8,
+    "category": "Electronics",
+    "name": "Headphones",
+    "price": 1999,
+    "rating": 4.0
+  },
+  {
+    "id": 9,
+    "category": "Kitchen",
+    "name": "Mixer Grinder",
+    "price": 3500,
+    "rating": 4.3
+  },
+  {
+    "id": 10,
+    "category": "Electronics",
+    "name": "Smart Watch",
+    "price": 3999,
+    "rating": 4.5
+  }
+]
